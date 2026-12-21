@@ -6,7 +6,7 @@ import { useState, useEffect } from 'react';
 import { Button } from '@/components/ui/button';
 import { Link } from '@/i18n/navigation';
 const stats = [
-  { value: '35+', label: 'YEARS OF EXPERIENCE' },
+  { value: '37+', label: 'YEARS OF EXPERIENCE' },
   { value: '250+', label: 'HECTARE AREAS' },
   { value: '6600+', label: 'HOUSING BUILT OVER THE LAST 5 YEARS' },
   { value: '15+', label: 'PROJECTS' },
