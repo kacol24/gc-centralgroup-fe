@@ -21,7 +21,7 @@ import AosProvider from '@/components/AosProvider';
 export const metadata: Metadata = {
   title: 'About Us | Central Group',
   description:
-    'Central Group is the leading property developer in Batam, Indonesia, with over 36 years of experience and prestigious awards. Discover our innovative projects, trusted partnerships, and commitment to building dream homes and communities. Contact us today to learn more!',
+    'Central Group is the leading property developer in Batam, Indonesia, with over 37 years of experience and prestigious awards. Discover our innovative projects, trusted partnerships, and commitment to building dream homes and communities. Contact us today to learn more!',
 };
 
 export default async function About() {
@@ -53,7 +53,7 @@ export default async function About() {
             data-aos="fade-up"
             data-aos-delay="200"
           >
-            The Best Developer in Batam by Property & Bank Award, dengan pengalaman lebih dari 36 Tahun sejak tahun 1989
+            The Best Developer in Batam by Property & Bank Award, dengan pengalaman lebih dari 37 Tahun sejak tahun 1989
             dalam membangun 6600 rumah impian Anda dalam 5 tahun ke belakang. Central Group telah berhasil mengembangkan
             beberapa proyek ternama dengan total lahan lebih dari 250 Ha di Kota Batam, beberapa diantaranya bekerjasama
             dengan developer bertaraf nasional seperti afiliasi Alam Sutera dan The Ascott Limited Singapura. Central
@@ -120,11 +120,7 @@ export default async function About() {
               <p className="mb-2 text-xs text-primary font-semibold">OUR CEO</p>
               <h2 className="mb-4 text-4xl text-textPrimary font-marcellus">PRINCIP MULJADI</h2>
               <p className="text-sm/6 text-textSecondary font-medium">
-                Princip Muljadi merupakan lulusan University of Technology Sidney Australia jurusan Finance and Banking.
-                Selama lebih dari 7 tahun, malang melintang di dunia Finance dan perbankan, di tahun 1999, ia kembali ke
-                Batam, dan tepat pada tahun 2005 fokus memajukan Central Group, hingga akhirnya saat ini Central Group
-                telah memiliki proyek - proyek sekala besar seperti The Central Sukajadi, Central Raya Tiban, Central
-                Raya Batuaji, Central Raya Tanjunguncang, Central Laguna Hills dan Central Hills
+                {content[locale as keyof typeof content].ceo.bio}
               </p>
             </div>
             <div

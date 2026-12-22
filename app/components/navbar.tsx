@@ -10,7 +10,7 @@ import {
   iconCaretDownWhite,
   iconMenuWhite,
 } from '@/app/lib/utils/svg';
-import { logoColGreen, logoColWhite, logoRowGreen, logo36white, logo36color } from '@/app/lib/utils/image';
+import { logoColGreen, logoColWhite, logoRowGreen, logo37white, logo37color } from '@/app/lib/utils/image';
 import { useState, useEffect } from 'react';
 import { IoCloseOutline } from 'react-icons/io5';
 import { useSearchParams } from 'next/navigation';
@@ -78,7 +78,7 @@ export default function Navbar() {
   const [variant, setVariant] = useState({
     text: 'text-white',
     logo: logoColWhite,
-    logo2: logo36white,
+    logo2: logo37white,
     iconMenu: iconMenuWhite,
     iconWhatsApp: iconWhatsAppWhite,
     iconCaretDown: iconCaretDownWhite,
@@ -111,7 +111,7 @@ export default function Navbar() {
         setVariant({
           text: 'text-black',
           logo: logoColGreen,
-          logo2: logo36color,
+          logo2: logo37color,
           iconMenu,
           iconWhatsApp,
           iconCaretDown,
@@ -120,7 +120,7 @@ export default function Navbar() {
         setVariant({
           text: 'text-white',
           logo: logoColWhite,
-          logo2: logo36white,
+          logo2: logo37white,
           iconMenu: iconMenuWhite,
           iconWhatsApp: iconWhatsAppWhite,
           iconCaretDown: iconCaretDownWhite,
@@ -215,7 +215,7 @@ export default function Navbar() {
                   <Image
                     // className={`w-[90px] ${isScrolled ? 'md:w-[138px]' : 'md:w-[112px]'}`}
                     className="h-[64px] w-auto"
-                    src={isScrolled ? logo36color : variant.logo2}
+                    src={isScrolled ? logo37color : variant.logo2}
                     alt="CG Logo"
                     height={1000}
                     width={1000}
